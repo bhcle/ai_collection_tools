@@ -1,0 +1,15 @@
+{
+  "name": "ai-collection-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A categorized collection of newly launched AI tools.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-readme.mjs",
+    "check": "node scripts/validate.mjs && node scripts/build-readme.mjs --check",
+    "test": "npm run check"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
