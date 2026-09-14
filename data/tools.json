@@ -2,6 +2,15 @@
   "tools": [
     {
       "rank": 1,
+      "name": "SerpRefs",
+      "url": "https://serprefs.com/",
+      "description": "AI-powered SEO backlink tool.",
+      "category": "Business & Marketing",
+      "added_on": "2026-09-14",
+      "free_tier": null
+    },
+    {
+      "rank": 2,
       "name": "Video Cutter AI",
       "url": "https://video-cutter.ai/",
       "description": "Turn Long Videos into Shorts with AI, Free Online, No Watermark, Unlimited & No Sign-up.",
@@ -10,7 +19,7 @@
       "free_tier": true
     },
     {
-      "rank": 2,
+      "rank": 3,
       "name": "ZipReel",
       "url": "https://zipreel.video/",
       "description": "AI tool for cinematic text-to-video and image-to-video generation",
@@ -19,7 +28,7 @@
       "free_tier": null
     },
     {
-      "rank": 3,
+      "rank": 4,
       "name": "HelloGen",
       "url": "https://hellogen.ai/",
       "description": "Free AI image generator with no watermark, plus 20+ premium image and video models from $9.99/month.",
@@ -28,7 +37,7 @@
       "free_tier": null
     },
     {
-      "rank": 4,
+      "rank": 5,
       "name": "Kadapt",
       "url": "https://kadapt.com/",
       "description": "Turns real-estate listing photos into narrated vertical property reels with planned shots, scripts, captions, and voiceovers.",
@@ -37,7 +46,7 @@
       "free_tier": null
     },
     {
-      "rank": 5,
+      "rank": 6,
       "name": "Travelscape",
       "url": "https://travelscape.ai/",
       "description": "The AI trip planner that plans, votes, and budgets your group trip in one place",
@@ -46,7 +55,7 @@
       "free_tier": true
     },
     {
-      "rank": 6,
+      "rank": 7,
       "name": "RemoveZero",
       "url": "https://removezero.com/",
       "description": "AI tool for removing product backgrounds and creating transparent commerce-ready images.",
@@ -55,7 +64,7 @@
       "free_tier": null
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name": "UltraHumanizer.ai",
       "url": "https://ultrahumanizer.ai/",
       "description": "Free AI tool for making machine-written text sound more natural",
@@ -64,7 +73,7 @@
       "free_tier": true
     },
     {
-      "rank": 8,
+      "rank": 9,
       "name": "Belle AI",
       "url": "https://www.aicoloranalysis.io/",
       "description": "AI personal color & beauty analysis — find your best colors from a selfie in 60 seconds.",
@@ -73,7 +82,7 @@
       "free_tier": null
     },
     {
-      "rank": 9,
+      "rank": 10,
       "name": "Infinite Slop",
       "url": "https://infiniteslop.ai/",
       "description": "An endless AI-generated TV channel shaped by viewer chat requests.",
@@ -82,7 +91,7 @@
       "free_tier": true
     },
     {
-      "rank": 10,
+      "rank": 11,
       "name": "omni 1.1 flash",
       "url": "https://omniflash.ai/omni-1-1-flash",
       "description": "AI platform for cinematic text-to-video and image-to-video generation",
@@ -91,7 +100,7 @@
       "free_tier": null
     },
     {
-      "rank": 11,
+      "rank": 12,
       "name": "SoundBoost",
       "url": "https://soundboost.ai/",
       "description": "AI music mastering platform with prompt-guided processing, reference mastering, and stem separation",
@@ -100,7 +109,7 @@
       "free_tier": null
     },
     {
-      "rank": 12,
+      "rank": 13,
       "name": "Image to Layers",
       "url": "https://imagelayered.com/",
       "description": "AI tool for separating images into editable transparent layers",
@@ -109,7 +118,7 @@
       "free_tier": null
     },
     {
-      "rank": 13,
+      "rank": 14,
       "name": "FortripAI",
       "url": "https://fortrip.ai/",
       "description": "AI travel decision and operations platform for planning, validating, optimizing, and booking complex multi-city trips.",
@@ -118,7 +127,7 @@
       "free_tier": null
     },
     {
-      "rank": 14,
+      "rank": 15,
       "name": "Furriq",
       "url": "https://www.furriq.com/",
       "description": "Furriq is a free AI-powered cat breed identifier. Upload a photo of any cat and get instant breed recognition with 95%+ accuracy. Browse 60+ detailed breed guides with health tips, temperament info, and care advice for cat lovers worldwide.",
@@ -127,7 +136,7 @@
       "free_tier": null
     },
     {
-      "rank": 15,
+      "rank": 16,
       "name": "Musicraft AI",
       "url": "https://www.musicraft.ai/",
       "description": "All-in-one AI workspace for generating, editing, mastering, and publishing music.",
@@ -136,7 +145,7 @@
       "free_tier": null
     },
     {
-      "rank": 16,
+      "rank": 17,
       "name": "Upscale Image",
       "url": "https://www.upscayl.app/",
       "description": "AI tool for upscaling and enhancing low-resolution images",
@@ -145,7 +154,7 @@
       "free_tier": null
     },
     {
-      "rank": 17,
+      "rank": 18,
       "name": "Flow AI",
       "url": "https://www.flowaivideo.org/",
       "description": "AI video generator for cinematic text-to-video and image-to-video creation",
@@ -154,7 +163,7 @@
       "free_tier": null
     },
     {
-      "rank": 18,
+      "rank": 19,
       "name": "Coach Call AI",
       "url": "https://coachcall.ai/",
       "description": "AI accountability coach using WhatsApp check-ins and scheduled phone calls",
@@ -163,7 +172,7 @@
       "free_tier": null
     },
     {
-      "rank": 19,
+      "rank": 20,
       "name": "Happy Shrimp Music",
       "url": "https://happyshrimpmusic.com/",
       "description": "AI platform for generating complete songs from text prompts",
@@ -172,7 +181,7 @@
       "free_tier": null
     },
     {
-      "rank": 20,
+      "rank": 21,
       "name": "Veline AI",
       "url": "https://www.velineai.com/",
       "description": "Veline AI is an AI girlfriend and virtual companion platform where users can chat with unique AI characters, build personalized relationships, and enjoy immersive conversations with text, images, voice, and video.",
@@ -181,7 +190,7 @@
       "free_tier": null
     },
     {
-      "rank": 21,
+      "rank": 22,
       "name": "PolyDraft",
       "url": "https://polydraft.ai/",
       "description": "AI website builder for continuous SEO, AI visibility, and multilingual growth",
@@ -190,7 +199,7 @@
       "free_tier": null
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "Pixelmax.art",
       "url": "https://pixelmax.art/",
       "description": "AI-powered online photo editor for editing, enhancing, restoring, and transforming images",
@@ -199,7 +208,7 @@
       "free_tier": null
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "Feedpik",
       "url": "https://feedpik.com/",
       "description": "Privacy-first AI RSS reader with user-controlled personalization, agents, and news intelligence tools.",
@@ -208,7 +217,7 @@
       "free_tier": null
     },
     {
-      "rank": 24,
+      "rank": 25,
       "name": "Bandmixr",
       "url": "https://bandmixr.com/",
       "description": "AI mixing and mastering for raw band stems",
@@ -217,7 +226,7 @@
       "free_tier": null
     },
     {
-      "rank": 25,
+      "rank": 26,
       "name": "PhoText",
       "url": "https://photext.ai/",
       "description": "AI-powered tool for editing text directly inside images and screenshots.",
@@ -226,7 +235,7 @@
       "free_tier": null
     },
     {
-      "rank": 26,
+      "rank": 27,
       "name": "x1 AI App Studio",
       "url": "https://x1.new/",
       "description": "Guided no-code platform for building and publishing iPhone apps",
@@ -235,7 +244,7 @@
       "free_tier": null
     },
     {
-      "rank": 27,
+      "rank": 28,
       "name": "Zread",
       "url": "https://zread.ai/",
       "description": "AI-powered platform for understanding GitHub repositories",
@@ -244,7 +253,7 @@
       "free_tier": null
     },
     {
-      "rank": 28,
+      "rank": 29,
       "name": "Llumo",
       "url": "https://www.llumohq.com/",
       "description": "Free AI visibility tracking across major answer engines",
@@ -253,7 +262,7 @@
       "free_tier": null
     },
     {
-      "rank": 29,
+      "rank": 30,
       "name": "Choicely",
       "url": "https://www.choicely.com/",
       "description": "Build real native apps by chatting with AI.",
@@ -262,7 +271,7 @@
       "free_tier": null
     },
     {
-      "rank": 30,
+      "rank": 31,
       "name": "XuanSeal AI BaZi Reading",
       "url": "https://www.xuanseal.com/",
       "description": "AI BaZi readings grounded in a calculated Four Pillars chart.",
@@ -271,7 +280,7 @@
       "free_tier": null
     },
     {
-      "rank": 31,
+      "rank": 32,
       "name": "AmazVid – Paste Product Link to Cinematic Video",
       "url": "https://amazvid.com/",
       "description": "Turns Amazon, Shopify, Etsy, or Temu product links into short cinematic listing videos while preserving product details.",
@@ -280,7 +289,7 @@
       "free_tier": null
     },
     {
-      "rank": 32,
+      "rank": 33,
       "name": "AI Bathroom Design",
       "url": "https://www.aibathroomredesign.com/",
       "description": "Free AI bathroom redesign tool. Upload a photo of your bathroom, choose from 40+ design styles (modern, spa, farmhouse…), and get a photorealistic makeover in seconds. No credit card required.",
@@ -289,7 +298,7 @@
       "free_tier": null
     },
     {
-      "rank": 33,
+      "rank": 34,
       "name": "InterviewCue AI",
       "url": "https://www.interviewcue.ai/",
       "description": "AI platform for personalized interview preparation and real-time interview guidance",
@@ -298,7 +307,7 @@
       "free_tier": null
     },
     {
-      "rank": 34,
+      "rank": 35,
       "name": "Spytrend",
       "url": "https://spytrend.com/",
       "description": "Competitive advertising intelligence for Facebook and TikTok, connecting ads, videos, landing pages, domains, countries, and advertiser profiles.",
@@ -307,7 +316,7 @@
       "free_tier": null
     },
     {
-      "rank": 35,
+      "rank": 36,
       "name": "OJO",
       "url": "https://ojo.art/",
       "description": "AI platform for creating UI designs, prototypes, and working apps",
@@ -316,7 +325,7 @@
       "free_tier": null
     },
     {
-      "rank": 36,
+      "rank": 37,
       "name": "Pulse — Speech-to-Text by Smallest AI",
       "url": "https://smallest.ai/speech-to-text",
       "description": "Voice AI platform for transcription, voice agents, and speech processing",
@@ -325,7 +334,7 @@
       "free_tier": null
     },
     {
-      "rank": 37,
+      "rank": 38,
       "name": "AI Deepfake",
       "url": "https://aideepfake.io/",
       "description": "Online AI face-swapping tool for private photo and video transformations",
@@ -334,7 +343,7 @@
       "free_tier": null
     },
     {
-      "rank": 38,
+      "rank": 39,
       "name": "Larridin",
       "url": "https://larridin.com/",
       "description": "Enterprise platform for measuring AI productivity, impact, workflows, and spending",
@@ -343,7 +352,7 @@
       "free_tier": null
     },
     {
-      "rank": 39,
+      "rank": 40,
       "name": "Ninjō",
       "url": "https://www.ninjo.ai/",
       "description": "AI sales agent platform for agencies and multi-channel customer conversations",
@@ -352,7 +361,7 @@
       "free_tier": null
     },
     {
-      "rank": 40,
+      "rank": 41,
       "name": "Agencly",
       "url": "https://agencly.app/",
       "description": "All-in-one agency workspace for projects, clients, contracts, and billing",
@@ -361,7 +370,7 @@
       "free_tier": null
     },
     {
-      "rank": 41,
+      "rank": 42,
       "name": "Zoey OS",
       "url": "https://zoeyos.com/",
       "description": "Adaptive personal AI operating system that remembers preferences, organizes tasks, and delegates routine work to AI assistants.",
@@ -370,7 +379,7 @@
       "free_tier": null
     },
     {
-      "rank": 42,
+      "rank": 43,
       "name": "Try OC Maker",
       "url": "https://tryocmaker.com/",
       "description": "AI character creation workspace for generating and refining anime, manga, chibi, fantasy, and game-style artwork.",
@@ -379,7 +388,7 @@
       "free_tier": null
     },
     {
-      "rank": 43,
+      "rank": 44,
       "name": "EditItAll",
       "url": "https://edititall.com/",
       "description": "Free private browser-based editors for photos, vectors, PDFs, images, and office files.",
@@ -388,7 +397,7 @@
       "free_tier": true
     },
     {
-      "rank": 44,
+      "rank": 45,
       "name": "MixVio AI",
       "url": "https://mixvio.ai/",
       "description": "AI workspace for generating videos, images, voiceovers, music, and audio",
@@ -397,7 +406,7 @@
       "free_tier": null
     },
     {
-      "rank": 45,
+      "rank": 46,
       "name": "Read PDF Aloud",
       "url": "https://readpdfaloud.com/",
       "description": "AI reader that converts PDFs and scanned documents into natural speech",
@@ -406,7 +415,7 @@
       "free_tier": null
     },
     {
-      "rank": 46,
+      "rank": 47,
       "name": "Comik AI",
       "url": "https://comik.ai/",
       "description": "AI platform for creating anime images, comics, characters, and videos",
@@ -415,7 +424,7 @@
       "free_tier": null
     },
     {
-      "rank": 47,
+      "rank": 48,
       "name": "Video to Text",
       "url": "https://video2text.net/",
       "description": "AI tool for converting videos and audio into multilingual text transcripts",
@@ -424,7 +433,7 @@
       "free_tier": null
     },
     {
-      "rank": 48,
+      "rank": 49,
       "name": "SENSY AI - Real AI Companion",
       "url": "https://sensy-ai.com/",
       "description": "SENSY is a premium AI companion that genuinely remembers you, has real boundaries, and evolves based on how you treat it. It’s a dynamic relationship, not just a chatbot.",

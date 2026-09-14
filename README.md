@@ -2,7 +2,7 @@
 
 <div align="center">
   <h1>Latest AI Collection Tools</h1>
-  <p>48 newly launched AI tools organized across 8 categories.</p>
+  <p>49 newly launched AI tools organized across 8 categories.</p>
 </div>
 
 > [!IMPORTANT]
@@ -16,7 +16,7 @@
 | [Image & Design](#image-and-design) | 13 |
 | [Audio & Speech](#audio-and-speech) | 7 |
 | [Development & No-Code](#development-and-no-code) | 4 |
-| [Business & Marketing](#business-and-marketing) | 6 |
+| [Business & Marketing](#business-and-marketing) | 7 |
 | [Productivity & Writing](#productivity-and-writing) | 5 |
 | [Travel & Lifestyle](#travel-and-lifestyle) | 4 |
 | [Chatbots & Companions](#chatbots-and-companions) | 2 |
@@ -25,6 +25,7 @@
 
 | Name | Description | Category | Added | Free tier |
 |---|---|---|---|:---:|
+| [SerpRefs](https://serprefs.com/) | AI-powered SEO backlink tool. | Business & Marketing | 2026-09-14 | Not verified |
 | [Video Cutter AI](https://video-cutter.ai/) | Turn Long Videos into Shorts with AI, Free Online, No Watermark, Unlimited & No Sign-up. | Video & Animation | 2026-08-31 | Yes |
 | [ZipReel](https://zipreel.video/) | AI tool for cinematic text-to-video and image-to-video generation | Video & Animation | 2026-08-31 | Not verified |
 | [HelloGen](https://hellogen.ai/) | Free AI image generator with no watermark, plus 20+ premium image and video models from $9.99/month. | Image & Design | 2026-08-31 | Not verified |
@@ -34,7 +35,6 @@
 | [UltraHumanizer.ai](https://ultrahumanizer.ai/) | Free AI tool for making machine-written text sound more natural | Productivity & Writing | 2026-08-31 | Yes |
 | [Belle AI](https://www.aicoloranalysis.io/) | AI personal color & beauty analysis — find your best colors from a selfie in 60 seconds. | Image & Design | 2026-08-31 | Not verified |
 | [Infinite Slop](https://infiniteslop.ai/) | An endless AI-generated TV channel shaped by viewer chat requests. | Video & Animation | 2026-08-30 | Yes |
-| [omni 1.1 flash](https://omniflash.ai/omni-1-1-flash) | AI platform for cinematic text-to-video and image-to-video generation | Video & Animation | 2026-08-30 | Not verified |
 
 <a id="video-and-animation"></a>
 ### Video & Animation
@@ -96,6 +96,7 @@
 
 | Name | Description | Added | Free tier |
 |---|---|---|:---:|
+| [SerpRefs](https://serprefs.com/) | AI-powered SEO backlink tool. | 2026-09-14 | Not verified |
 | [Kadapt](https://kadapt.com/) | Turns real-estate listing photos into narrated vertical property reels with planned shots, scripts, captions, and voiceovers. | 2026-08-31 | Not verified |
 | [Llumo](https://www.llumohq.com/) | Free AI visibility tracking across major answer engines | 2026-08-28 | Not verified |
 | [Spytrend](https://spytrend.com/) | Competitive advertising intelligence for Facebook and TikTok, connecting ads, videos, landing pages, domains, countries, and advertiser profiles. | 2026-08-28 | Not verified |
