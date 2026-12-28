@@ -2,7 +2,7 @@
 
 <div align="center">
   <h1>Latest AI Collection Tools</h1>
-  <p>49 newly launched AI tools organized across 8 categories.</p>
+  <p>50 newly launched AI tools organized across 8 categories.</p>
 </div>
 
 > [!IMPORTANT]
@@ -12,7 +12,7 @@
 
 | Category | Tools |
 |---|---:|
-| [Video & Animation](#video-and-animation) | 7 |
+| [Video & Animation](#video-and-animation) | 8 |
 | [Image & Design](#image-and-design) | 13 |
 | [Audio & Speech](#audio-and-speech) | 7 |
 | [Development & No-Code](#development-and-no-code) | 4 |
@@ -25,6 +25,7 @@
 
 | Name | Description | Category | Added | Free tier |
 |---|---|---|---|:---:|
+| [LobbyClip](https://www.lobbyclip.com/) | Turns two photos of friends, couples or pets into short MP4 duo videos. One-time credits start at $4.99; no subscription. Static photo-layout previews are free and separate from video generation. | Video & Animation | 2026-12-28 | Not verified |
 | [SerpRefs](https://serprefs.com/) | AI-powered SEO backlink tool. | Business & Marketing | 2026-09-14 | Not verified |
 | [Video Cutter AI](https://video-cutter.ai/) | Turn Long Videos into Shorts with AI, Free Online, No Watermark, Unlimited & No Sign-up. | Video & Animation | 2026-08-31 | Yes |
 | [ZipReel](https://zipreel.video/) | AI tool for cinematic text-to-video and image-to-video generation | Video & Animation | 2026-08-31 | Not verified |
@@ -34,13 +35,13 @@
 | [RemoveZero](https://removezero.com/) | AI tool for removing product backgrounds and creating transparent commerce-ready images. | Image & Design | 2026-08-31 | Not verified |
 | [UltraHumanizer.ai](https://ultrahumanizer.ai/) | Free AI tool for making machine-written text sound more natural | Productivity & Writing | 2026-08-31 | Yes |
 | [Belle AI](https://www.aicoloranalysis.io/) | AI personal color & beauty analysis — find your best colors from a selfie in 60 seconds. | Image & Design | 2026-08-31 | Not verified |
-| [Infinite Slop](https://infiniteslop.ai/) | An endless AI-generated TV channel shaped by viewer chat requests. | Video & Animation | 2026-08-30 | Yes |
 
 <a id="video-and-animation"></a>
 ### Video & Animation
 
 | Name | Description | Added | Free tier |
 |---|---|---|:---:|
+| [LobbyClip](https://www.lobbyclip.com/) | Turns two photos of friends, couples or pets into short MP4 duo videos. One-time credits start at $4.99; no subscription. Static photo-layout previews are free and separate from video generation. | 2026-12-28 | Not verified |
 | [Video Cutter AI](https://video-cutter.ai/) | Turn Long Videos into Shorts with AI, Free Online, No Watermark, Unlimited & No Sign-up. | 2026-08-31 | Yes |
 | [ZipReel](https://zipreel.video/) | AI tool for cinematic text-to-video and image-to-video generation | 2026-08-31 | Not verified |
 | [Infinite Slop](https://infiniteslop.ai/) | An endless AI-generated TV channel shaped by viewer chat requests. | 2026-08-30 | Yes |
